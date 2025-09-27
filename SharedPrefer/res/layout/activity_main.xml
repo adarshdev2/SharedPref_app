@@ -1,0 +1,50 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editText_PersonName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Name"
+        android:ems="10" />
+
+    <EditText
+        android:id="@+id/editText_EmailAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Email"
+        android:ems="10"
+        android:layout_below="@id/editText_PersonName"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/button_save"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:layout_below="@id/editText_EmailAddress"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/button_clear"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Clear"
+        android:layout_toRightOf="@id/button_save"
+        android:layout_alignTop="@id/button_save"
+        android:layout_marginLeft="16dp" />
+
+    <Button
+        android:id="@+id/button_retrieve"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Retrieve"
+        android:layout_toRightOf="@id/button_clear"
+        android:layout_alignTop="@id/button_save"
+        android:layout_marginLeft="16dp" />
+
+</RelativeLayout>
